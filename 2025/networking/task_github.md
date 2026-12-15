@@ -36,4 +36,19 @@ git push origin _name_of_branch
 so if we need to something at the remote and want to move at the local 
 git pull origin master
 
+now we need to see that how to ssh will be work to local to the remote or remote to the local repo
 
+so first we need the public private key pair 
+
+so these keys are the present in the .ssh folder in the local so we need to the private key in the .ssh 
+folder and the public key will be set at the github account by the ssh&gcp keys 
+
+make the ssh key setup in the github account 
+after that just we need git clone and put the ssh link of the remote repo
+and it will be the at the local because the repo owner we are and in the account we set the ssh key 
+so we can easily chnaged in the repo modified in it and tracked and commit that but it will not apper
+at the remote so wee need to git push origin _name of the branch 
+so in the remote repo also reflects that changes 
+easiy piesi 
+we can also make the new brnach and push the file the diferent branch so in the remote also 
+brnach will be chnaged
